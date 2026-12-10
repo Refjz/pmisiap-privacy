@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMISiap Privacy Policy</title>
+<style>body{font-family:system-ui,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1b2333}h1{color:#1f4fd1}h2{margin-top:28px;font-size:20px}a{color:#1f4fd1;word-break:break-all}</style></head><body><p><a href="kebijakan-privasi.html">Baca dalam Bahasa Indonesia</a></p>
+<h1>PMISiap Privacy Policy</h1>
+<p>Effective date: 8 December 2026</p>
+<p>PMISiap ("the app", "we"; formerly named EPSiap) is a work-language test practice app for Android, currently for Korea (EPS-TOPIK), Japan (JFT-Basic), Taiwan (workplace Mandarin), Hong Kong (workplace Cantonese), Malaysia (Malay), Singapore (workplace English) and Germany (German for nurses). This policy explains what data the app uses, why, and the choices you have.</p>
+<h2>Summary</h2>
+<ul>
+<li>You <strong>do not need an account</strong>. We do not ask for your name, email, phone number, or photos.</li>
+<li>Your study progress is <strong>stored only on your phone</strong>. We do not receive your progress data.</li>
+<li>Only the optional <strong>Chat with AI</strong> feature (since v2.1) sends your conversation text to an AI service to get a reply. See section 4a.</li>
+<li>The app shows <strong>ads from Google AdMob</strong>. AdMob may collect device data such as the advertising ID to show and measure ads.</li>
+<li>Premium purchases are processed by <strong>Google Play</strong>. We never see your card or payment details.</li>
+</ul>
+<h2>1. Data stored on your device</h2>
+<p>So the app can remember your progress, the following is kept in the app's local storage on your phone:
+- language, home country, destination country, work sector, test date, and settings (dark mode, font size, reminder time);
+- mock test history and scores, per-category statistics, wrong and starred questions;
+- vocabulary, alphabet (Hangeul, hiragana, katakana, pinyin), grammar and quiz progress, stage 2 checklist, streak, achievements, and study plan;
+- Premium status (one-time or subscription), ad-free time, and extra-pack unlock time earned from rewarded ads;
+- (since v2.2) your target score, CBT simulation results and practice candidate number, the official-jobs checklist, friend challenges (the nickname you choose and the nicknames &amp; scores contained in challenge links you open), and downloaded voice packs.</p>
+<p>This data is not sent to us. The <strong>Delete all data</strong> button on the Results &amp; Weak Spots screen deletes your study history and progress. To remove all app data, go to <strong>Phone settings &gt; Apps &gt; PMISiap &gt; Storage &gt; Clear data</strong>, or uninstall the app.</p>
+<p><strong>Backup &amp; restore (since v2.0).</strong> There are three options, none of which use our servers:
+- <strong>Backup code</strong>: a text code with your progress, shared only where you choose (for example WhatsApp or a note).
+- <strong>Backup file</strong>: a .json file you save yourself through the Android file picker (for example to Google Drive, phone storage or WhatsApp) and open yourself to restore. The app only reads or writes the file you pick.
+- <strong>Android Auto Backup</strong>: the app keeps a copy of your progress (pmisiap-backup.json) and your reminder settings in its storage. If Google backup is on for your phone, Android backs that copy up to your Google account and restores it when you set up a new phone or reinstall. This backup is encrypted and managed by Google according to your phone settings; we cannot access it. No other app data is included.</p>
+<p>We do not receive these codes, files or backups.</p>
+<h2>2. Advertising (Google AdMob)</h2>
+<p>The free version shows banner ads, full-screen ads, and optional rewarded ads from Google AdMob. To serve, cap, and measure ads and to prevent fraud, Google may collect and process:
+- the advertising ID and other device identifiers;
+- device and app information (phone model, Android version, language);
+- IP address and approximate location derived from it;
+- ad interactions (impressions, clicks).</p>
+<p>In regions where consent is required (for example the EEA and UK), the app shows Google's consent form (User Messaging Platform) before ads load, and you can change your choice through the ad privacy option in Settings. Anywhere, you can reset or delete your advertising ID in <strong>Phone settings &gt; Google &gt; Ads</strong>.</p>
+<p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>
+Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>Premium users do not see ads. Rewarded ads are always optional: you choose to watch a video for a reward (1 hour without ads, or the extra question pack unlocked for 24 hours).</p>
+<h2>3. Premium purchase (Google Play Billing)</h2>
+<p>Premium can be bought once or as a monthly subscription through Google Play. Subscriptions renew automatically and can be cancelled anytime in Google Play &gt; Payments &amp; subscriptions. Payment is handled entirely by Google. The app only receives the purchase status from Google Play on your phone so it can unlock and restore Premium. We do not receive card numbers, balances, or other payment data.</p>
+<h2>4. Audio (text-to-speech)</h2>
+<p>Audio is produced by the text-to-speech engine installed on your phone (for example Speech Services by Google), or, if you download one, by a voice pack stored on your phone (see section 4b). The app only passes the question text to that engine. Answers you type in dictation mode are only checked on your phone.</p>
+<p><strong>Microphone (Speaking Practice, since v1.9).</strong> The microphone is used only when you tap the 🎤 button in Speaking Practice, and permission is requested only at that moment. Your speech is turned into text by your phone's built-in speech recognition service (for example the Google app / Speech Services by Google), which may process it on the phone or on Google's servers depending on your phone settings. PMISiap only receives the resulting text to calculate a score on your phone. PMISiap does not save recordings, does not send your voice or that text to our servers, and does not use the microphone outside Speaking Practice. Google privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2>4a. Chat with AI (since v2.1)</h2>
+<p>The <strong>Chat with AI</strong> feature is optional and only runs if you open it and accept the on-screen notice. When you use it:
+- the text you type or speak on that screen, the previous AI replies (up to the last 12 messages), the practice language &amp; situation, level and display language are sent over an encrypted connection (HTTPS) to our small server on <strong>Cloudflare Workers</strong>;
+- the server passes them to the <strong>Cloudflare Workers AI</strong> model, or when it is busy to the <strong>Google Gemini API</strong>, to create a reply, and sends that reply back to your phone;
+- the app also sends a <strong>random ID</strong> created by the app (not your advertising ID or phone number), and the server sees your IP address, only to limit messages per minute so this free service is not abused.</p>
+<p>Our server <strong>does not store</strong> conversations; they only exist on your screen and are gone when you leave. AI providers may process and temporarily keep data under their own policies; on the free Google Gemini service, Google may use inputs to improve its services. So <strong>do not type personal data</strong> (full name, address, phone number, passport number) in this feature. Cloudflare privacy policy: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a> · Gemini API terms: <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a></p>
+<p>Everything else in the app (including Safe Departure Check and the wage calculator) stays offline and sends no data.</p>
+<p><strong>Share score (since v2.1).</strong> The "Share your score" button creates a score card image on your phone and opens the Android share menu. The image only goes to the app you choose.</p>
+<h2>4b. Friend challenges and voice packs (since v2.2)</h2>
+<p><strong>Friend challenges.</strong> No account or server is used. When you share a challenge, the app puts the challenge (question set number, destination) and the scoreboard (nicknames, scores, time taken and day played) inside the link, and opens the Android share menu so you choose who gets it (for example a WhatsApp group). Anyone with the link can see those nicknames and scores, so use a nickname rather than your full name. The link opens a small page on GitHub Pages that reads the scoreboard from the link in your browser and does not store it; GitHub may log basic visit data (such as IP address) under its own policy: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Scores from links you open are saved only on your phone.</p>
+<p><strong>Voice packs.</strong> If you tap Download on the Offline mode screen, the app downloads a list of packs and a ZIP of audio recordings from our GitHub Pages site and stores them in the app's private storage. Only a normal web request is made (GitHub may see your IP address); no personal data is sent. You can delete a pack anytime on the same screen.</p>
+<p><strong>Official jobs &amp; CBT simulation.</strong> These screens work offline. Links to SISKOP2MI, Kemnaker and other official sites open in your browser.</p>
+<h2>5. Permissions</h2>
+<ul>
+<li><strong>Internet &amp; network state</strong>: load ads, contact Google Play for purchases, open official links, (since v2.1) the Chat with AI feature and (since v2.2) downloading optional voice packs. Other study features work without internet.</li>
+<li><strong>Notifications</strong>: show the daily study reminder, only if you turn it on. Since v2.0 the reminder can include a countdown to your test date and today's study targets, all calculated on your phone.</li>
+<li><strong>Run at startup</strong>: reschedule the reminder after the phone restarts.</li>
+<li><strong>Billing</strong>: Premium purchase through Google Play.</li>
+<li><strong>Microphone</strong> (since v1.9): only for Speaking Practice, requested the first time you tap 🎤. You can decline; everything else still works.</li>
+</ul>
+<h2>6. Links to other websites</h2>
+<p>The Schedule &amp; Announcements screen links to official websites (for example the sending agency of your country, EPS/HRD Korea, and The Japan Foundation). Those sites have their own privacy policies.</p>
+<h2>7. Children</h2>
+<p>PMISiap is meant for adult job seekers (18 and older). It is not directed at children, and we do not knowingly collect personal data from children.</p>
+<h2>8. Security</h2>
+<p>Progress data stays on your phone and is not sent to our servers. Chat with AI conversations are sent over HTTPS and are not stored on our server. Ad and purchase communication with Google uses encrypted connections provided by Google.</p>
+<h2>9. Changes</h2>
+<p>We may update this policy when the app's features change. The effective date above will be updated too.</p>
+<h2>10. Contact</h2>
+<p>For privacy questions, contact us at: <strong>support@zidnysoft.com</strong></p>
+</body></html>
